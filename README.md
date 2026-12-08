@@ -3,13 +3,6 @@
 <div align="center">
 
 <p>
-  <kbd><b>ishant.web</b></kbd>
-  <kbd>ML &amp; Automations</kbd>
-  <kbd>Open Source</kbd>
-  <kbd>+</kbd>
-</p>
-
-<p>
   <kbd>&lt;</kbd> <kbd>&gt;</kbd> <a href="https://github.com/idleremake"><kbd>Reload</kbd></a>
   &nbsp; <code>https://github.com/idleremake</code> &nbsp;
   <kbd>Bookmark</kbd>

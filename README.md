@@ -153,6 +153,6 @@
 ---
 
 <div align="center">
-  <sub><code>200 OK</code> · <a href="#top">Back to Top</a></sub>
+  <sub><code>Thanks! use -> </code> · <a href="#top">Back to Top</a></sub>
 </div>
 

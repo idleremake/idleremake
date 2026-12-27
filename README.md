@@ -40,20 +40,10 @@
     <td>
       <h3>Hey, I'm Ishant</h3>
       <p><b>Student</b> · Developer Tools · Telegram Serverless · ML &amp; AI Automations</p>
-      <p>
-        <a href="https://github.com/idleremake?tab=repositories">
-          <img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" />
-        </a>
-        <a href="https://x.com/idleremake">
-          <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
-        </a>
-        <a href="https://t.me/idleremake">
-          <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
-        </a>
-        <a href="#connect">
-          <img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" />
-        </a>
-      </p>
+      <p><a href="https://github.com/idleremake?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a></p>
+      <p><a href="https://x.com/idleremake"><img src="https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a></p>
+      <p><a href="https://t.me/idleremake"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a></p>
+      <p><a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a></p>
     </td>
   </tr>
 </table>
@@ -182,17 +172,9 @@ Exploring ML models, Rust, and AI automations.
 
 ## Connect
 
-<p>
-  <a href="https://t.me/idleremake">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://x.com/idleremake">
-    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://instagram.com/idleremake">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+<p><a href="https://t.me/idleremake"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a></p>
+<p><a href="https://x.com/idleremake"><img src="https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a></p>
+<p><a href="https://instagram.com/idleremake"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a></p>
 
 ---
 

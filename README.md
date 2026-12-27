@@ -17,6 +17,7 @@
 <p>
   <a href="#home">Home</a> ·
   <a href="#projects">Projects</a> ·
+  <a href="#stats">Stats</a> ·
   <a href="#stack">Stack</a> ·
   <a href="#connect">Connect</a>
 </p>
@@ -119,6 +120,16 @@
 | [**ieri**](https://ieri-letterbox.vercel.app) | Digital time-capsule letterbox where people leave messages for the future | `Web` | `Live` |
 
 Exploring ML models, Rust, and AI automations.
+
+---
+
+## Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img src="./assets/stats-light.svg" width="100%" alt="All-time GitHub stats for idleremake since 2023, including contributions, commits, streaks, yearly history, and top languages." />
+</picture>
 
 ---
 
